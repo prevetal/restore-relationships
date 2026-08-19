@@ -1,0 +1,150 @@
+@media print,
+(max-width: 1023px)
+{
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        margin-bottom: 40px;
+
+
+        .logo
+        {
+            font-size: var(--font_size_l);
+        }
+
+
+        .menu
+        {
+            display: none;
+        }
+
+
+        .order_btn
+        {
+            min-width: 260px;
+            height: 45px;
+            margin-left: auto;
+        }
+
+
+        .mob_menu_btn
+        {
+            display: flex;
+        }
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        .image_wrap
+        {
+            order: 2;
+
+            width: 100%;
+        }
+
+
+        .data
+        {
+            align-content: center;
+            align-items: center;
+
+            width: 100%;
+
+            text-align: center;
+        }
+    }
+
+
+
+    /*-----------
+        Stats
+    -----------*/
+    .stats
+    {
+        .grid_row
+        {
+            --items_per_line: 4;
+            --gap_x: var(--inner_gap_l);
+            --gap_y: var(--inner_gap_l);
+        }
+
+
+        .item
+        {
+            .desc
+            {
+                br
+                {
+                    display: none;
+                }
+            }
+        }
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info
+    {
+        .data
+        {
+            width: 100%;
+        }
+
+
+        .image_wrap
+        {
+            width: 100%;
+            margin-top: var(--block_padding_l);
+        }
+    }
+
+
+
+    /*-------------
+        Results
+    -------------*/
+    .results
+    {
+        .grid_row
+        {
+            --items_per_line: 3;
+        }
+    }
+
+
+
+    /*-------------------
+        Personal work
+    -------------------*/
+    .personal_work
+    {
+        .image_wrap
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .links
+        {
+            flex-direction: column;
+            gap: var(--inner_gap_s);
+        }
+    }
+}

@@ -1,0 +1,154 @@
+@media (max-width: 767px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --cont_padding: 20px;
+        --font_size_title_l: 32px;
+        --font_size_title: 30px;
+        --font_size_title_s: 28px;
+        --font_size_title_xs: 24px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        margin-bottom: var(--inner_gap);
+        padding-block: var(--inner_gap_xs);
+
+
+        .order_btn
+        {
+            display: none;
+        }
+    }
+
+
+
+    /*-----------
+        Stats
+    -----------*/
+    .stats
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+            --gap_y: var(--block_padding_l);
+        }
+    }
+
+
+
+    /*-------------
+        Results
+    -------------*/
+    .results
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+
+
+        .empty
+        {
+            display: none;
+        }
+    }
+
+
+
+    /*-----------
+        Facts
+    -----------*/
+    .facts
+    {
+        .item
+        {
+            .name
+            {
+                line-height: 130%;
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Get analysis
+    ------------------*/
+    .get_analysis
+    {
+        .gender
+        {
+            .grid_row
+            {
+                --items_per_line: 1;
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        Personal work
+    -------------------*/
+    .personal_work
+    {
+        .data,
+        .top_requests
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*-------------
+        Reviews
+    -------------*/
+    .reviews
+    {
+        .swiper-slide
+        {
+            max-width: calc(100% - var(--cont_padding));
+        }
+    }
+
+
+
+    /*-----------
+        Cases
+    -----------*/
+    .cases
+    {
+        .swiper
+        {
+            --slideWidth: 320px;
+        }
+
+
+        .case
+        {
+            .person
+            {
+                .photo
+                {
+                    width: 140px;
+
+
+                    & + *
+                    {
+                        width: calc(100% - 150px);
+                    }
+                }
+            }
+        }
+    }
+}

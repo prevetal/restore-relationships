@@ -1,0 +1,293 @@
+@media print,
+(max-width: 1279px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+        --font_size_title_l: 44px;
+        --font_size_title: 38px;
+        --font_size_title_s: 32px;
+        --font_size_title_xs: 28px;
+        --block_head_offset: 40px;
+        --block_head_offset_s: 28px;
+        --block_padding_l: 40px;
+        --block_padding: 32px;
+        --block_padding_s: 24px;
+        --outside_gap_l: 120px;
+        --outside_gap: 80px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        margin-bottom: 48px;
+
+
+        .logo
+        {
+            font-size: var(--font_size_xl);
+        }
+
+
+        .order_btn
+        {
+            min-width: 224px;
+            height: 48px;
+            margin-left: 60px;
+        }
+    }
+
+
+
+    /*----------------
+        Block head
+    ----------------*/
+    .block_head
+    {
+        gap: var(--inner_gap_l);
+
+
+        .desc
+        {
+            font-size: var(--font_size_l);
+        }
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        .data
+        {
+            .pre_title
+            {
+                margin-bottom: var(--inner_gap);
+
+                font-size: var(--font_size_s);
+            }
+
+
+            .desc
+            {
+                margin-top: var(--inner_gap);
+            }
+
+
+            .btn
+            {
+                width: 380px;
+                height: 68px;
+                margin-top: var(--inner_gap_xl);
+            }
+        }
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info
+    {
+        .data
+        {
+            .info
+            {
+                font-size: var(--font_size_l);
+            }
+
+
+            .person
+            {
+                gap: 5px;
+            }
+        }
+
+
+        .image_wrap
+        {
+            .links
+            {
+                a
+                {
+                    padding-block: 6px;
+
+                    font-size: var(--font_size_l);
+                }
+            }
+        }
+
+
+        .quote
+        {
+            width: 740px;
+            margin-top: 60px;
+            padding-block: var(--inner_gap_l) var(--inner_gap_xs);
+        }
+    }
+
+
+
+    /*-------------
+        Results
+    -------------*/
+    .results
+    {
+        .grid_row
+        {
+            --gap_x: var(--inner_gap);
+            --gap_y: var(--inner_gap);
+        }
+
+
+        .item
+        {
+            .desc
+            {
+                line-height: 130%;
+            }
+        }
+    }
+
+
+
+    /*-----------
+        Facts
+    -----------*/
+    .facts
+    {
+        .item
+        {
+            padding-block: var(--block_padding) var(--block_padding_s);
+
+
+            .desc
+            {
+                width: 760px;
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        Personal work
+    -------------------*/
+    .personal_work
+    {
+        .data
+        {
+            .sub_title
+            {
+                font-size: var(--font_size_l);
+            }
+
+
+            .items
+            {
+                gap: var(--inner_gap);
+
+                width: 420px;
+                margin-top: var(--inner_gap_l);
+
+
+                .val
+                {
+                    font-size: var(--font_size_l);
+                }
+            }
+        }
+
+
+        .action
+        {
+            margin-top: 60px;
+
+
+            .btn
+            {
+                width: 320px;
+                height: 68px;
+            }
+        }
+    }
+
+
+
+    /*-----------
+        Cases
+    -----------*/
+    .cases
+    {
+        .case
+        {
+            .person
+            {
+                .photo
+                {
+                    width: 148px;
+
+
+                    & + *
+                    {
+                        width: calc(100% - 158px);
+                    }
+                }
+            }
+        }
+
+
+        .btn
+        {
+            width: 320px;
+            height: 68px;
+        }
+    }
+
+
+
+    /*------------------
+        Action block
+    ------------------*/
+    .action_block
+    {
+        padding-block: 68px;
+
+
+        .desc
+        {
+            width: 780px;
+
+            font-size: var(--font_size_l);
+        }
+
+
+        .link
+        {
+            width: 320px;
+            height: 68px;
+            margin-top: 60px;
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        padding-block: 68px var(--inner_gap_xl);
+    }
+}

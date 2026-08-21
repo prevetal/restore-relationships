@@ -102,4 +102,22 @@ document.addEventListener('DOMContentLoaded', function() {
 		$('body').toggleClass('lock')
 		$('.mob_menu, .overlay').toggleClass('show')
 	})
+
+
+	const observer = new IntersectionObserver(
+		(entries) => {
+			entries.forEach((entry) => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('animated')
+
+					observer.unobserve(entry.target)
+				}
+			})
+		},
+		{
+			threshold: 0.2,
+		}
+	)
+
+	document.querySelectorAll('.animate').forEach((el) => observer.observe(el))
 })
